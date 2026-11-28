@@ -1,0 +1,9 @@
+# compiler stuff
+*.class
+bin/
+
+# local scripts
+*.sh
+
+# local JARs
+*.jar
