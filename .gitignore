@@ -1,9 +1,13 @@
 # compiler stuff
-*.class
 bin/
+*.class
+
+# generated binaries
+*.jar
+dist/
+
+# temporary packaging files
+packaging/input/
 
 # local scripts
-*.sh
-
-# local JARs
-*.jar
+getloc.sh
