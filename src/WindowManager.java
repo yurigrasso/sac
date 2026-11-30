@@ -13,16 +13,16 @@ public class WindowManager {
         window.setSize(1280, 720);
         window.setLocationRelativeTo(null);
         window.setVisible(true);
-        Logger.pushInfo("Main window initialized.");
+        SACLogger.pushInfo("Main window initialized.");
 
         switchScreen(new MainMenuScreen());
     }
 
     public static void switchScreen(Screen screen) {
-        Logger.pushInfo("Requested screen switch to: " + screen.getName() + ", switching now...");
+        SACLogger.pushInfo("Requested screen switch to: " + screen.getName() + ", switching now...");
 
         if (currentScreen != null) {
-            Logger.pushInfo("Executing the previous screen's onExit()...");
+            SACLogger.pushInfo("Executing the previous screen's onExit()...");
             currentScreen.onExit();
             window.remove(currentScreen.getPanel());
         }
@@ -30,12 +30,12 @@ public class WindowManager {
         currentScreen = screen;
         window.add(currentScreen.getPanel(), BorderLayout.CENTER);
 
-        Logger.pushInfo("Executing the new screen's onEnter()...");
+        SACLogger.pushInfo("Executing the new screen's onEnter()...");
         currentScreen.onEnter();
 
         window.revalidate();
         window.repaint();
 
-        Logger.pushInfo("Screens were switched successfully, new screen is: " + currentScreen.getName() + ".");
+        SACLogger.pushInfo("Screens were switched successfully, new screen is: " + currentScreen.getName() + ".");
     }
 }

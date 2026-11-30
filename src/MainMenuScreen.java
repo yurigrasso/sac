@@ -22,12 +22,12 @@ public class MainMenuScreen extends JPanel implements Screen {
 
     @Override
     public void onEnter() {
-        Logger.pushInfo("Entered Main Menu (MainMenuScreen).");
+        SACLogger.pushInfo("Entered Main Menu (MainMenuScreen).");
     }
 
     @Override
     public void onExit() {
-        Logger.pushInfo("Exited Main Menu (MainMenuScreen).");
+        SACLogger.pushInfo("Exited Main Menu (MainMenuScreen).");
     }
 
     @Override

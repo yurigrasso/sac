@@ -1,4 +1,4 @@
-public class Logger {
+public class SACLogger {
     public static void pushInfo(String message) {
         if (!Global.isVerbose) { // user doesn't care if not in verbose mode
             return;
