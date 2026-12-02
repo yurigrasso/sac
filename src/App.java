@@ -7,7 +7,12 @@ public class App {
                     System.exit(0);
                 }
 
-                case "-v", "--verbose" -> Global.isVerbose = true;
+                case "-v", "--version" -> {
+                    System.out.println("v0.0.1-alpha.2");
+                    System.exit(0);
+                }
+
+                case "-V", "--verbose" -> Global.isVerbose = true;
                 case "-p", "--portable" -> Global.isPortable = true;
 
                 default -> {
@@ -38,13 +43,16 @@ public class App {
 
     public static void printHelp() {
         System.out.println("""
-        Usage: java -jar sac-v0.0.1-alpha.2.jar [OPTIONS]
+        Usage:
+            java -jar sac-v0.0.1-alpha.2.jar [OPTIONS] (using the JAR file)
+            ./sac [OPTIONS] (for Linux)
 
         A simple program to manage your school grades & subjects.
 
         Options:
             -h, --help          Show this help message, then exit.
-            -v, --verbose       Show additional logs, instead of only important WARNINGS
+            -v, --version       Show the current version of SAC, then exit.
+            -V, --verbose       Show additional logs, instead of only important WARNINGS
                                 and ERRORS.
             -p, --portable      Run without creating local save data, profiles can still
                                 be imported/exported.
