@@ -8,7 +8,7 @@ public class MainMenuScreen extends JPanel implements Screen {
 
         JLabel title = new JLabel("Welcome to SAC!");
         title.setForeground(new Color(255, 255, 255));
-        title.setFont(new Font("Inter", Font.BOLD, 48));
+        title.setFont(Global.DEFAULT_FONT);
         title.setHorizontalAlignment(SwingConstants.CENTER);
         title.setVerticalAlignment(SwingConstants.CENTER);
 
@@ -21,14 +21,10 @@ public class MainMenuScreen extends JPanel implements Screen {
     }
 
     @Override
-    public void onEnter() {
-        SACLogger.pushInfo("Entered Main Menu (MainMenuScreen).");
-    }
+    public void onEnter() {}
 
     @Override
-    public void onExit() {
-        SACLogger.pushInfo("Exited Main Menu (MainMenuScreen).");
-    }
+    public void onExit() {}
 
     @Override
     public String getName() {

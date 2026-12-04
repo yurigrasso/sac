@@ -6,13 +6,14 @@ cd "$(dirname "$0")" # change the current working directory to the script's
 VERSION="0.0.1-alpha.2"
 JAR_NAME="sac-v${VERSION}.jar"
 
-echo "Compiling SAC v${VERSION} ..."
-
 rm -rf bin
 mkdir -p bin
 
 # compilation
 javac -d bin src/*.java
+
+# resource adding
+cp -R resources/. bin/
 
 echo "Creating JAR..."
 
@@ -22,4 +23,4 @@ jar --create \
     --main-class App \
     -C bin .
 
-echo "Build completed: ${JAR_NAME}"
+echo "JAR created successfully: ${JAR_NAME}"

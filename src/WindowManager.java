@@ -12,6 +12,7 @@ public class WindowManager {
         window.setMinimumSize(new Dimension(1280, 720));
         window.setSize(1280, 720);
         window.setLocationRelativeTo(null);
+        window.setIconImage(Global.APP_ICON);
         window.setVisible(true);
         SACLogger.pushInfo("Main window initialized.");
 
