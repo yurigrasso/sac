@@ -30,7 +30,7 @@ rm -rf "dist/${APP_NAME}"
 jpackage \
     --type app-image \
     --name "$APP_NAME" \
-    --app-version "$VERSION" \
+    --app-version "0.0.1" \
     --description "$APP_DESCRIPTION" \
     --icon resources/icons/sac_icon.png \
     --vendor "yurigrasso" \
@@ -43,4 +43,4 @@ jpackage \
 # tar -czf "dist/${APP_NAME}-v${VERSION}-Linux-x64.tar.gz" \
 #    -C dist "$APP_NAME"
 
-echo "Build is complete: dist/sac"
+echo "Build is complete: dist/$APP_NAME"
